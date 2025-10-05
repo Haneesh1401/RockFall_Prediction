@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+joblib
+xgboost
+pandas
+numpy
+scikit-learn
+rasterio
+opencv-python-headless
+shapely
+psycopg2-binary
+redis
+celery
+python-multipart
